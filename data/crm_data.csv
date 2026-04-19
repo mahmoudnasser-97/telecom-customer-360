@@ -1,0 +1,4 @@
+customer_id,name,plan_name,status,updated_at
+C001,Mahmoud Nasser,Flex 50,Active,2026-01-01
+C002,Ahmed Ali,Red Classic,Active,2026-01-01
+C003,Sara John,Flex 30,Suspended,2026-01-05
